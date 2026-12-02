@@ -40,16 +40,6 @@
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
   },
   {
-    "date": "2026-11-20",
-    "source": "Receita Federal",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS",
-    "summary": "Tributação Empresas de todo o Brasil poderão acessar o ambiente Piloto e conhecer as funcionalidades desenvolvidas para a Contribuição sobre Bens e Serviços (CBS). tags: RTC",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-amplia-acesso-ao-ambiente-de-producao-restrita-do-piloto-da-cbs"
-  },
-  {
     "date": "2026-11-13",
     "source": "CGIBS",
     "level": "official",
@@ -398,5 +388,15 @@
     "title": "Atos Técnicos Conjuntos",
     "summary": "",
     "url": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
+  },
+  {
+    "date": null,
+    "source": "CGIBS",
+    "level": "official",
+    "kind": "normative",
+    "kind_label": "Ato conjunto",
+    "title": "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026.",
+    "summary": "Publicação normativa oficial do Comitê Gestor do IBS.",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
   }
 ]

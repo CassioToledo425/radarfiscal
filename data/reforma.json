@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-04",
+    "source": "Receita Federal",
+    "level": "official",
+    "kind": "update",
+    "kind_label": "Atualização",
+    "title": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+    "summary": "Tributação tags: RTC",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
+  },
+  {
+    "date": "2026-12-04",
+    "source": "Receita Federal",
+    "level": "official",
+    "kind": "update",
+    "kind_label": "Atualização",
+    "title": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+    "summary": "Serviços A partir das 9h, os contribuintes poderão transmitir os eventos relativos a novembro de 2026, com entrega até 15 de dezembro. tags: RTC",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12"
+  },
+  {
     "date": "2026-12-03",
     "source": "Receita Federal",
     "level": "official",

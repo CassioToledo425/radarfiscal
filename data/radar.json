@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-09",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
+    "title": "9 de dezembro de 2026 Rio de Janeiro recebe edição do Seminário Reforma Tributária pelo Brasil",
+    "summary": "",
+    "url": "https://fenacon.org.br/noticias/rio-de-janeiro-recebe-edicao-do-circuito-reforma-tributaria-pelo-brasil/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-09",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
+    "title": "9 de dezembro de 2026 Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples",
+    "summary": "",
+    "url": "https://fenacon.org.br/reforma-tributaria/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples/",
+    "category": "Radar fiscal"
+  },
+  {
     "date": "2026-12-08",
     "source": "FENACON",
     "level": "institutional",
@@ -84,39 +104,9 @@
     "source": "FENACON",
     "level": "institutional",
     "kind": "update",
-    "title": "3 de dezembro de 2026 Reforma tributária: pleito defendido pela CNC é atendido",
-    "summary": "",
-    "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-03",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
-    "title": "3 de dezembro de 2026 Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
-    "summary": "",
-    "url": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-03",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
     "title": "3 de dezembro de 2026 Governo publica alterações nos regulamentos do IBS e da CBS",
     "summary": "",
     "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-03",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
-    "title": "3 de dezembro de 2026 Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-    "summary": "",
-    "url": "https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/",
     "category": "Radar fiscal"
   },
   {
@@ -151,52 +141,12 @@
   },
   {
     "date": null,
-    "source": "CFC",
-    "level": "institutional",
-    "kind": "update",
-    "title": "Webinar – Reforma Tributária: Parametrização do IBS/CBS 2027 para optantes do Simples Nacional",
-    "summary": "Palestrante: Samanta Pinheiro Transmitido pelo canal do Youtube do CRCBA Leia mais Sem categoria 23 novembro, 2026 Link permanente",
-    "url": "https://cfc.org.br/eventoscfc/webinar-reforma-tributaria-parametrizacao-do-ibs-cbs-2027-para-optantes-do-simples-nacional/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "TRIBUTAÇÃO MP mantém IRRF de 3% para leasing de aeronaves em 2027 Ontem 16:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81537/leasing-de-aeronaves-tera-irrf-de-3-em-2027/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "TRIBUTAÇÃO GLOBAL Receita Federal atualiza Perguntas e Respostas do Adicional da CSLL Hoje 09:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81585/receita-atualiza-orientacoes-sobre-o-adicional-da-csll/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "TRIBUTAÇÃO Carf mantém IRPJ e CSLL sobre descontos de plano de recuperação judicial Hoje 17:15",
+    "title": "TRIBUTAÇÃO Carf mantém IRPJ e CSLL sobre descontos de plano de recuperação judicial Ontem 17:15",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81609/carf-mantem-irpj-e-csll-sobre-descontos-na-recuperacao-judicial/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "TRANSAÇÃO TRIBUTÁRIA Receita muda regras para transação tributária e define novos limites Ontem 15:15",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81527/receita-altera-regras-para-transacao-de-debitos-tributarios/",
     "category": "Radar fiscal"
   },
   {
@@ -207,16 +157,6 @@
     "title": "TERCEIRO SETOR EM FOCO: Reforma Tributária no Terceiro Setor — Sua Organização Está Preparada? O que muda na prática, quais os impactos para as OSCs e como se preparar para as novas regras tributárias.",
     "summary": "Capacitadora: CRCSP - CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SAO PAULO Programa: 09h15 - 10h30 Painel 1: Reforma Tributária no Terceiro Setor — Sua Organização Está Preparada? O que muda na prática, quais os impactos para as OSCs e como se preparar para as novas regras tributárias. Palestrante: Marcelo Monello",
     "url": "https://cfc.org.br/eventoscfc/terceiro-setor-em-foco-reforma-tributaria-no-terceiro-setor-sua-organizacao-esta-preparada-o-que-muda-na-pratica-quais-os-impactos-para-as-oscs-e-como-se-preparar-para-as-novas-regras-tri/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "SIMPLES NACIONAL Simples Nacional 2027: o que conferir no Portal antes de 20 de dezembro Hoje 09:15",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81575/receita-defere-376-mil-pedidos-de-opcao-pelo-simples-para-2027/",
     "category": "Radar fiscal"
   },
   {
@@ -254,9 +194,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Sua empresa pode pagar pelo erro fiscal de um fornecedor? Ontem 20:30",
+    "title": "REFORMA TRIBUTÁRIA Relator da CBS propõe alíquota de 10,5%, abaixo do cálculo de 11,3% do TCU Hoje 11:45",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81541/reforma-tributaria-exige-atencao-a-gestao-de-fornecedores/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81651/relator-da-cbs-propoe-aliquota-de-10-5-ao-senado/",
     "category": "Radar fiscal"
   },
   {
@@ -264,7 +204,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma tributária: 71% dos profissionais contábeis preveem aumento nos preços dos serviços Hoje 15:15",
+    "title": "REFORMA TRIBUTÁRIA Reforma tributária: 71% dos profissionais contábeis preveem aumento nos preços dos serviços Ontem 15:15",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81592/reforma-tributaria-deve-elevar-honorarios-contabeis/",
     "category": "Radar fiscal"
@@ -274,9 +214,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA PLP quer garantir alíquota zero de IBS e CBS para serviços de cooperativas de crédito Ontem 14:45",
+    "title": "REFORMA TRIBUTÁRIA Reforma tributária do consumo: operações imobiliárias Hoje 12:30",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81522/plp-esclarece-aliquota-zero-de-ibs-e-cbs-para-cooperativas-de-credito/",
+    "url": "https://www.contabeis.com.br/conteudo/artigos/81647/reforma-tributaria-regras-para-imoveis-de-pessoa-fisica/",
     "category": "Radar fiscal"
   },
   {
@@ -284,9 +224,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Milhas, DeRE e créditos: veja o que mudou no regulamento da CBS Ontem 14:00",
+    "title": "REFORMA TRIBUTÁRIA Receita prepara ato para disciplinar migração de créditos de PIS e Cofins para a CBS Hoje 11:15",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81521/regulamento-da-cbs-mudancas-em-milhas-dere-e-creditos/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81629/receita-prepara-ato-sobre-creditos-de-pis-e-cofins-na-cbs/",
     "category": "Radar fiscal"
   },
   {
@@ -294,9 +234,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA IBS e CBS: veja o que muda para as empresas com a atualização dos regulamentos e prazos importantes Ontem 15:00",
+    "title": "REFORMA TRIBUTÁRIA Receita flexibiliza validações da NF-e na Reforma Tributária Hoje 18:30",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81652/nf-e-na-reforma-tributaria-mudancas-em-3-etapas/",
     "category": "Radar fiscal"
   },
   {
@@ -304,9 +244,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA IBS e CBS: nova nota técnica separa eventos da NF-e e prevê entregas em 2027 Ontem 17:00",
+    "title": "REFORMA TRIBUTÁRIA Como minimizar os efeitos da CBS a partir de 2027 Hoje 19:30",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/",
+    "url": "https://www.contabeis.com.br/conteudo/artigos/81571/cbs-em-servicos-como-evitar-perda-de-rentabilidade/",
     "category": "Radar fiscal"
   },
   {
@@ -314,9 +254,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Crédito de PIS e Cofins do imobilizado em 2027: as quotas que seguem como crédito presumido da CBS e o que conferir no fechamento Ontem 18:30",
+    "title": "REFORMA TRIBUTÁRIA CBS: Receita anuncia ato para tratar da migração de créditos de PIS/Cofins Hoje 10:00",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81504/creditos-de-pis-e-cofins-do-imobilizado-passam-a-cbs/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81625/cbs-receita-prepara-ato-sobre-uso-de-creditos-de-pis-cofins-na-transicao/",
     "category": "Radar fiscal"
   },
   {
@@ -324,9 +264,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "RECEITA FEDERAL Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais Hoje 10:15",
+    "title": "RECEITA FEDERAL Compartilha Receita: Parada Programada do Serviços de Compartilhamento de Dados Fiscais Hoje 09:30",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81577/receita-padroniza-habilitacao-a-regimes-e-beneficios-fiscais/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81623/compartilha-receita-tera-duas-paradas-programadas-em-janeiro-veja-os-horarios/",
     "category": "Radar fiscal"
   },
   {
@@ -334,9 +274,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "NOTA FISCAL Receita atualiza modelo nacional da nota fiscal de serviço com regras da Reforma Tributária Hoje 12:00",
+    "title": "NOTA FISCAL NFS-e: tomador já pode emitir nota de serviço importado no ambiente nacional Hoje 11:00",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81586/nfs-e-ganha-novo-modelo-com-regras-da-reforma-tributaria/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81626/nfs-e-tomador-pode-emitir-nota-de-servico-importado-em-ambiente-nacional/",
     "category": "Radar fiscal"
   },
   {
@@ -344,17 +284,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "NOTA FISCAL DE SERVIÇOS NFS-e adia entrada em produção dos três releases da NT 009 para esta terça-feira (8) Hoje 09:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81581/nfs-e-releases-da-nt-009-sao-adiados/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "NFS-E NACIONAL IBS e CBS na NFS-e Nacional: as rejeições mais comuns e como corrigir cada uma Hoje 18:30",
+    "title": "NFS-E NACIONAL IBS e CBS na NFS-e Nacional: as rejeições mais comuns e como corrigir cada uma Ontem 18:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/artigos/81607/nfs-e-como-corrigir-rejeicoes-de-ibs-e-cbs/",
     "category": "Radar fiscal"
@@ -367,6 +297,46 @@
     "title": "Jornada da Reforma Tributária – Carazinho",
     "summary": "Palestrantes: Gustavo Ferres da Silveira – Vice-Presidente de Controle Interno do CRCRS Nazareno Jorge Beltramin Domingos – Representante do CRCRS em Passo Fundo Leia mais Sem categoria 24 novembro, 2026 Link permanente",
     "url": "https://cfc.org.br/eventoscfc/jornada-da-reforma-tributaria-carazinho/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "CFC",
+    "level": "institutional",
+    "kind": "update",
+    "title": "Joaquim Bezerra destaca desafios da Reforma Tributária em entrevista à Record",
+    "summary": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, participou do podcast Mercado em Movimento, da Record, em entrevista dedicada aos impactos da Reforma Tributária na economia brasileira, nos preços e no poder de compra da população. Durante a conversa, o presidente destacou a dimensão histórica ",
+    "url": "https://cfc.org.br/noticias/joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em-entrevista-a-record/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "IPI Zona Franca: empresas podem contestar lista de produtos sujeitos ao IPI até a próxima segunda-feira (14) Hoje 10:15",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81628/ipi-na-zfm-prazo-para-revisar-lista-de-ncms-vai-ate-dia-14/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "INCENTIVO FISCAL Capacitação em tecnologia poderá gerar dedução de até 5% do IR das empresas Hoje 12:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81631/empresas-poderao-deduzir-ate-5-do-ir-ao-capacitar-jovens/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "IMPOSTO DE RENDA Receita Federal prorroga consulta sobre tributação de altas rendas e dividendos Hoje 09:15",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81624/receita-amplia-prazo-para-consulta-sobre-altas-rendas-e-dividendos/",
     "category": "Radar fiscal"
   },
   {
@@ -394,29 +364,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "EXECUÇÃO FISCAL STJ admite bloqueio de ativos antes de citação por edital em execução fiscal Hoje 16:45",
+    "title": "EXECUÇÃO FISCAL STJ admite bloqueio de ativos antes de citação por edital em execução fiscal Ontem 16:45",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81602/stj-permite-bloqueio-de-ativos-antes-de-citacao-por-edital/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "ESCRITURAÇÃO FISCAL EFD-Reinf de novembro deve ser entregue até 15 de dezembro; veja o que conferir Hoje 11:15",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81584/efd-reinf-de-novembro-vence-em-15-de-dezembro/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "EFD-CONTRIBUIÇÕES EFD-Contribuições de outubro vence em 14/12: como conciliar o último trimestre antes da CBS Hoje 11:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81583/efd-contribuicoes-de-outubro-vence-em-14-12/",
     "category": "Radar fiscal"
   },
   {
@@ -434,7 +384,17 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "DERE DeRE: empresas devem observar leiaute específico ao reabrir competências de novembro e dezembro Hoje 14:45",
+    "title": "DIRBI Receita Federal inclui 38 benefícios fiscais na DIRBI a partir de 2027 Hoje 09:45",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81627/dirbi-tera-38-novos-beneficios-fiscais-para-declarar-em-2027/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "DERE DeRE: empresas devem observar leiaute específico ao reabrir competências de novembro e dezembro Ontem 14:45",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81590/dere-qual-leiaute-usar-ao-reabrir-novembro-e-dezembro/",
     "category": "Radar fiscal"
@@ -447,6 +407,16 @@
     "title": "Câmara Técnica Debate “Operacionalização na Prática da Reforma Tributária a partir de janeiro de 2027”",
     "summary": "A Reforma Tributária entra em uma nova etapa em janeiro de 2027. Para auxiliar os profissionais da contabilidade a compreender os aspectos práticos e operacionalizar nesse período de transição, o CRCSC promove no dia 10/12, às 10h, a Câmara Técnica Debate, com o tema “Operacionalização na Prática da Reforma Tributária ",
     "url": "https://cfc.org.br/eventoscfc/camara-tecnica-debate-operacionalizacao-na-pratica-da-reforma-tributaria-a-partir-de-janeiro-de-2027/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "CRIMES TRIBUTÁRIOS Inadimplência fiscal pode se tornar crime Hoje 19:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81639/reforma-tributaria-pode-reduzir-crimes-ligados-ao-icms/",
     "category": "Radar fiscal"
   },
   {
@@ -514,9 +484,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "ARTIGO TRIBUTÁRIO Simples Nacional em 2027: pagar menos impostos pode fazer sua empresa perder clientes? Ontem 13:30",
+    "title": "AJUSTE FISCAL Pacote fiscal prevê corte de emendas e mudanças na arrecadação em 2027 Hoje 15:30",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81526/simples-nacional-em-2027-credito-pode-afetar-vendas/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81634/congresso-negocia-corte-de-r-10-8-bi-em-emendas-para-2027/",
     "category": "Radar fiscal"
   },
   {
@@ -524,7 +494,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "AJUSTE FISCAL Governo propõe pacote fiscal de R$ 100 bilhões para 2027; veja medidas Hoje 16:00",
+    "title": "AJUSTE FISCAL Governo propõe pacote fiscal de R$ 100 bilhões para 2027; veja medidas Ontem 16:00",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81600/pacote-fiscal-preve-r-100-bi-em-medidas-para-2027/",
     "category": "Radar fiscal"
@@ -534,7 +504,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "AJUSTE FISCAL Governo prevê arrecadar R$ 22 bilhões com quatro medidas tributárias em 2027 Hoje 16:30",
+    "title": "AJUSTE FISCAL Governo prevê arrecadar R$ 22 bilhões com quatro medidas tributárias em 2027 Ontem 16:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81601/governo-preve-r-22-bi-com-quatro-medidas-tributarias/",
     "category": "Radar fiscal"

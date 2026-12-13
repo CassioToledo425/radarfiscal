@@ -1,6 +1,116 @@
 [
   {
     "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "TRIBUTAÇÃO Ajuste fiscal vai à sanção com IRRF de 5% sobre determinadas aplicações de FII e Fiagro 11/12/2026 10:15",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81710/fii-e-fiagro-projeto-preve-irrf-de-5-em-aplicacoes/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA TCU homologa metodologia para calcular a alíquota de referência da CBS em 2028 11/12/2026 10:45",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81715/cbs-em-2028-tcu-homologa-metodologia-da-aliquota/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA Split payment: entenda porque 2027 já mexe no caixa, mesmo antes da obrigatoriedade 11/12/2026 20:30",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA Reforma Tributária: empresas do Simples Nacional podem começar 2027 em desvantagem de até 9,25% sobre seus estoques 11/12/2026 19:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/artigos/81737/credito-de-cbs-em-estoques-pode-afetar-empresas-do-simples/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA NFS-e: versão 1.03 da Nota Técnica 008 atualiza regras do DANFSe 11/12/2026 09:45",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81714/nfs-e-nova-versao-da-nt-008-preve-danfse-especial/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA CNS pede ao STF prazo de 90 dias para cobrança da CBS em 2027 11/12/2026 12:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA CNPJ técnico para advogado autônomo: o que é, quem precisa e por que só vale a partir de 2027 11/12/2026 18:30",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/artigos/81704/cnpj-tecnico-para-advogado-entenda-a-regra-para-2027/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "OBRIGAÇÕES FISCAIS Dirbi 2027 inclui 38 novos itens na declaração 11/12/2026 20:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "NOTA FISCAL Confaz limita a R$ 200 mil uso de NF-e no lugar da NFC-e com DANFE Simplificado Tipo 2 11/12/2026 14:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "DOCUMENTOS FISCAIS NFCom: Confaz permite dispensar escrituração na migração dos modelos 21 e 22 11/12/2026 14:15",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81721/nfcom-confaz-dispensa-escrituracao-na-migracao/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "AJUSTE FISCAL Câmara conclui votação de projeto que taxa big techs e aumenta CSLL dos bancos 11/12/2026 09:15",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81707/camara-aprova-projeto-que-taxa-big-techs-e-eleva-csll/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-11",
     "source": "FENACON",
     "level": "institutional",
     "kind": "update",
@@ -67,16 +177,6 @@
     "title": "REFORMA TRIBUTÁRIA Loteamento rural e Reforma Tributária: como ficam o PIS e a Cofins em 2027 nos contratos assinados em 2026 10/12/2026 19:00",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/artigos/81661/cbs-em-lote-vendido-em-2026-o-que-muda-nas-parcelas/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-10",
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Câmara aprova regra para créditos de PIS/Cofins sobre estoques de bebidas 10/12/2026 11:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81684/camara-aprova-credito-de-pis-cofins-para-estoque-de-bebidas/",
     "category": "Radar fiscal"
   },
   {
@@ -211,16 +311,6 @@
   },
   {
     "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "TRIBUTAÇÃO Ajuste fiscal vai à sanção com IRRF de 5% sobre determinadas aplicações de FII e Fiagro Ontem 10:15",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81710/fii-e-fiagro-projeto-preve-irrf-de-5-em-aplicacoes/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
     "source": "CFC",
     "level": "institutional",
     "kind": "update",
@@ -264,59 +354,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA TCU homologa metodologia para calcular a alíquota de referência da CBS em 2028 Ontem 10:45",
+    "title": "REFORMA TRIBUTÁRIA Reforma tributária: menos de 12% das empresas analisaram impacto financeiro e advogados esperam alta nas demandas Ontem 09:00",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81715/cbs-em-2028-tcu-homologa-metodologia-da-aliquota/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Split payment: entenda porque 2027 já mexe no caixa, mesmo antes da obrigatoriedade Ontem 20:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma Tributária: empresas do Simples Nacional podem começar 2027 em desvantagem de até 9,25% sobre seus estoques Ontem 19:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81737/credito-de-cbs-em-estoques-pode-afetar-empresas-do-simples/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA NFS-e: versão 1.03 da Nota Técnica 008 atualiza regras do DANFSe Ontem 09:45",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81714/nfs-e-nova-versao-da-nt-008-preve-danfse-especial/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA CNS pede ao STF prazo de 90 dias para cobrança da CBS em 2027 Ontem 12:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA CNPJ técnico para advogado autônomo: o que é, quem precisa e por que só vale a partir de 2027 Ontem 18:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81704/cnpj-tecnico-para-advogado-entenda-a-regra-para-2027/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
     "category": "Radar fiscal"
   },
   {
@@ -327,26 +367,6 @@
     "title": "OFICINA CRCSP | REFORMA TRIBUTÁRIA: SUA PREFEITURA ESTÁ PREPARADA? Os desafios e as ações práticas para a nova realidade tributária.",
     "summary": "Capacitadora: CRCSP - CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SAO PAULO Programa: OFICINA CRCSP | REFORMA TRIBUTÁRIA: SUA PREFEITURA ESTÁ PREPARADA? Os desafios e as ações práticas para a nova realidade tributária. Palestrantes: Luciano de Lima e Alexandre Di Pietra Moderadora: Márcia de Souza Montanholi Horári",
     "url": "https://cfc.org.br/eventoscfc/oficina-crcsp-reforma-tributaria-sua-prefeitura-esta-preparada-os-desafios-e-as-acoes-praticas-para-a-nova-realidade-tributaria/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "OBRIGAÇÕES FISCAIS Dirbi 2027 inclui 38 novos itens na declaração Ontem 20:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "NOTA FISCAL Confaz limita a R$ 200 mil uso de NF-e no lugar da NFC-e com DANFE Simplificado Tipo 2 Ontem 14:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
     "category": "Radar fiscal"
   },
   {
@@ -397,16 +417,6 @@
     "title": "Descomplicando o tributário",
     "summary": "Podcasts Últimos Mais que Gestão Conversas de Trabalho Contábeis Tech Contabilizando Analisando Tributos Papo de Previdência Carreira em Tópicos IA na prática",
     "url": "https://www.contabeis.com.br/conteudo/podcasts/descomplicando-o-tributario/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "DOCUMENTOS FISCAIS NFCom: Confaz permite dispensar escrituração na migração dos modelos 21 e 22 Ontem 14:15",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81721/nfcom-confaz-dispensa-escrituracao-na-migracao/",
     "category": "Radar fiscal"
   },
   {
@@ -467,16 +477,6 @@
     "title": "Atuação do CFC fortalece a valorização dos profissionais da contabilidade na reforma tributária",
     "summary": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade conquistaram importante reconhecimento de sua atuaçã",
     "url": "https://cfc.org.br/noticias/atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidade-na-reforma-tributaria/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "AJUSTE FISCAL Câmara conclui votação de projeto que taxa big techs e aumenta CSLL dos bancos Ontem 09:15",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81707/camara-aprova-projeto-que-taxa-big-techs-e-eleva-csll/",
     "category": "Radar fiscal"
   }
 ]

@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-14",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
+    "title": "14 de dezembro de 2026 Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
+    "summary": "",
+    "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
+    "title": "14 de dezembro de 2026 Liberadas novas APIs para Apuração de CBS",
+    "summary": "",
+    "url": "https://fenacon.org.br/reforma-tributaria/liberadas-novas-apis-para-apuracao-de-cbs/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
+    "title": "14 de dezembro de 2026 Cruzeiro da Reforma Tributária do Sescon GF reúne profissionais de todo o Brasil em imersão de conhecimento e networking",
+    "summary": "",
+    "url": "https://fenacon.org.br/noticias/cruzeiro-da-reforma-tributaria-do-sescon-gf-reune-profissionais-de-todo-o-brasil-em-imersao-de-conhecimento-e-networking/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-12",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA Reforma tributária: menos de 12% das empresas analisaram impacto financeiro e advogados esperam alta nas demandas 12/12/2026 09:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
+    "category": "Radar fiscal"
+  },
+  {
     "date": "2026-12-11",
     "source": "Portal Contábeis",
     "level": "specialized",
@@ -250,36 +290,6 @@
     "category": "Radar fiscal"
   },
   {
-    "date": "2026-12-08",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
-    "title": "8 de dezembro de 2026 Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
-    "summary": "",
-    "url": "https://fenacon.org.br/reforma-tributaria/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-08",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
-    "title": "8 de dezembro de 2026 NFS-e: releases 1, 2 e 3 da Nota Técnica 009 entram em produção em 08 de dezembro",
-    "summary": "",
-    "url": "https://fenacon.org.br/reforma-tributaria/nfs-e-releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-08-de-dezembro/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-07",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
-    "title": "7 de dezembro de 2026 Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
-    "summary": "",
-    "url": "https://fenacon.org.br/reforma-tributaria/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria/",
-    "category": "Radar fiscal"
-  },
-  {
     "date": "2026-10-06",
     "source": "FENACON",
     "level": "institutional",
@@ -347,16 +357,6 @@
     "title": "Reforma Tributária e protagonismo dos profissionais da contabilidade são destaques da RBC nº 281",
     "summary": "A ampliação do papel estratégico dos profissionais da contabilidade na implementação da Reforma Tributária do Consumo é o principal destaque da edição nº 281 da Revista Brasileira de Contabilidade (RBC), publicação editada pelo Conselho Federal de Contabilidade (CFC). A revista, referente aos meses de setembro e outubr",
     "url": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma tributária: menos de 12% das empresas analisaram impacto financeiro e advogados esperam alta nas demandas Ontem 09:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
     "category": "Radar fiscal"
   },
   {

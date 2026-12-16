@@ -14,6 +14,16 @@
     "source": "FENACON",
     "level": "institutional",
     "kind": "update",
+    "title": "16 de dezembro de 2026 Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
+    "summary": "",
+    "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-16",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
     "title": "16 de dezembro de 2026 Prazo para cancelar opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina domingo",
     "summary": "",
     "url": "https://fenacon.org.br/noticias/prazo-para-cancelar-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-domingo/",
@@ -71,56 +81,6 @@
   },
   {
     "date": "2026-12-14",
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma Tributária: como a CBS afetará os estoques das empresas. 14/12/2026 21:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81749/reforma-tributaria-credito-da-cbs-sobre-estoques/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-14",
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma Tributária pode encarecer exames e pressionar laboratórios 14/12/2026 18:15",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81786/reforma-tributaria-pode-elevar-custos-do-diagnostico/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-14",
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA CBS: definida a alíquota, o desafio agora é o caixa 14/12/2026 20:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81743/cbs-em-2027-aliquota-rad-e-split-payment/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-14",
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA CBS coloca sistemas de gestão das empresas à prova na nova fase da Reforma Tributária 14/12/2026 18:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-14",
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "PIS E COFINS STJ nega crédito de PIS/Cofins por insumos comprados com alíquota zero 14/12/2026 16:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-14",
     "source": "FENACON",
     "level": "institutional",
     "kind": "update",
@@ -147,16 +107,6 @@
     "title": "14 de dezembro de 2026 Cruzeiro da Reforma Tributária do Sescon GF reúne profissionais de todo o Brasil em imersão de conhecimento e networking",
     "summary": "",
     "url": "https://fenacon.org.br/noticias/cruzeiro-da-reforma-tributaria-do-sescon-gf-reune-profissionais-de-todo-o-brasil-em-imersao-de-conhecimento-e-networking/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-11",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
-    "title": "11 de dezembro de 2026 Estudo aponta que a alíquota da CBS pode ser de 9,53% sem perda de arrecadação",
-    "summary": "",
-    "url": "https://fenacon.org.br/reforma-tributaria/estudo-aponta-que-a-aliquota-da-cbs-pode-ser-de-953-sem-perda-de-arrecadacao/",
     "category": "Radar fiscal"
   },
   {
@@ -194,9 +144,29 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
+    "title": "TRIBUTAÇÃO Crédito judicial ilíquido: STJ fixa deferimento da habilitação como marco para IRPJ e CSLL Hoje 11:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81844/stj-define-quando-credito-judicial-iliquido-entra-no-irpj-e-na-csll/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
     "title": "SIMPLES NACIONAL Encontre o anexo e calcule a alíquota da atividade de sua empresa através da descrição ou do CNAE.",
     "summary": "Ferramentas Ferramentas « Voltar Reforma Tributária Simples Nacional Anexos do Super Simples Análise Imposto de Renda Calculadora INSS e IR NFe DANFE/CTe DACTE Ferramentas Contábeis Ferramentas que ajudam o profissional contábil, empreendedores e acadêmicos",
     "url": "https://www.contabeis.com.br/conteudo/ferramentas/simples-nacional",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "SIMPLES NACIONAL Atenção: prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS acaba dia 20 Hoje 10:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81843/simples-nacional-prazo-para-cancelar-opcao-termina-dia-20/",
     "category": "Radar fiscal"
   },
   {
@@ -224,9 +194,19 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma Tributária: Receita e Comitê Gestor unificam regras de 18 documentos fiscais Ontem 09:30",
+    "title": "REFORMA TRIBUTÁRIA Índice provisório de IBS/CBS poderá exigir nota de ajuste em até 30 dias Hoje 10:45",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81842/ibs-cbs-indice-provisorio-pode-exigir-ajuste-em-ate-30-dias/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA Reforma tributária do consumo: CNPJ para pessoas físicas Hoje 17:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/artigos/81866/reforma-tributaria-do-consumo-cnpj-para-pessoas-fisicas/",
     "category": "Radar fiscal"
   },
   {
@@ -254,9 +234,19 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Cashback da CBS: Receita fixa limite provisório de R$ 37 por documento Ontem 09:00",
+    "title": "REFORMA TRIBUTÁRIA Receita e CGIBS fazem ajuste temporário no retorno do fechamento mensal da DeRE Hoje 09:15",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81796/cashback-da-cbs-receita-fixa-teto-de-r-37-por-documento/",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA DOU publica calendário especial de IBS e CBS para 2027 Hoje 11:45",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027/",
     "category": "Radar fiscal"
   },
   {
@@ -287,6 +277,16 @@
     "title": "OFICINA CRCSP | REFORMA TRIBUTÁRIA: SUA PREFEITURA ESTÁ PREPARADA? Os desafios e as ações práticas para a nova realidade tributária.",
     "summary": "Capacitadora: CRCSP - CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SAO PAULO Programa: OFICINA CRCSP | REFORMA TRIBUTÁRIA: SUA PREFEITURA ESTÁ PREPARADA? Os desafios e as ações práticas para a nova realidade tributária. Palestrantes: Luciano de Lima e Alexandre Di Pietra Moderadora: Márcia de Souza Montanholi Horári",
     "url": "https://cfc.org.br/eventoscfc/oficina-crcsp-reforma-tributaria-sua-prefeitura-esta-preparada-os-desafios-e-as-acoes-praticas-para-a-nova-realidade-tributaria/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "OBRIGAÇÕES ACESSÓRIAS DeRE: zeros no retorno do fechamento não representam o imposto apurado Hoje 12:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/",
     "category": "Radar fiscal"
   },
   {
@@ -327,6 +327,26 @@
     "title": "INCENTIVO FISCAL Senado pauta aumento de 1% para 4% da dedução do IR para reciclagem Ontem 15:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81820/senado-analisa-aumento-de-deducao-do-ir-para-reciclagem/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "INCENTIVO FISCAL PDP do SUS: Câmara aprova alívio de IRPJ e CSLL para receitas ligadas a investimentos Hoje 16:45",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81863/pdp-do-sus-camara-aprova-beneficio-de-irpj-e-csll/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "IBS/CBS Câmara aprova regra de IBS e CBS para passagens aéreas Hoje 15:45",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
     "category": "Radar fiscal"
   },
   {
@@ -437,16 +457,6 @@
     "title": "CIRCUITO CONTÁBIL DO CRCSP EM TAUBATÉ E REGIÃO: REFORMA TRIBUTÁRIA, AUTOMAÇÃO Inteligente- COMPETÊNCIAS COMPORTAMENTAIS (resiliência e gestão do estresse)",
     "summary": "Capacitadora: CRCSP - CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SAO PAULO Programa: 14h00 às 14h30 - Credenciamento com Café de boas vindas Painel 1: Mente Forte, Futuro em Movimento: Como Enfrentar os Desafios da Profissão Contábil - COMPETÊNCIAS COMPORTAMENTAIS (resiliência e gestão do estresse) Roseane Soares ",
     "url": "https://cfc.org.br/eventoscfc/circuito-contabil-do-crcsp-em-taubate-e-regiao-reforma-tributaria-automacao-inteligente-competencias-comportamentais-resiliencia-e-gestao-do-estresse/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "CBS Empresas poderão utilizar créditos de PIS e Cofins para abater CBS Ontem 09:15",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/",
     "category": "Radar fiscal"
   },
   {

@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-15",
+    "source": "Receita Federal",
+    "level": "official",
+    "kind": "update",
+    "kind_label": "Atualização",
+    "title": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
+    "summary": "Serviços Microempresas e empresas de pequeno porte têm até o próximo domingo (20/12) para rever suas escolhas quanto ao regime de tributação aplicável a partir de janeiro de 2027.",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
+  },
+  {
     "date": "2026-12-14",
     "source": "Receita Federal",
     "level": "official",
@@ -28,6 +38,16 @@
     "title": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
     "summary": "Tributação Orientações operacionais para implementação da devolução personalizada da Contribuição sobre Bens e Serviços (CBS), na modalidade Cashback Desconto, pelos prestadores de serviços de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário, gás canalizado e telecomunicações. t",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "CGIBS",
+    "level": "official",
+    "kind": "normative",
+    "kind_label": "Ato conjunto",
+    "title": "ATO CONJUNTO RFB/CGIBS Nº 13, DE 14 DE DEZEMBRO DE 2026",
+    "summary": "Publicação normativa oficial do Comitê Gestor do IBS.",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
   },
   {
     "date": "2026-12-11",
@@ -68,16 +88,6 @@
     "title": "ATO CONJUNTO RFB/CGIBS Nº 11, DE 9 DE DEZEMBRO DE 2026",
     "summary": "Publicação normativa oficial do Comitê Gestor do IBS.",
     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf"
-  },
-  {
-    "date": "2026-12-07",
-    "source": "Receita Federal",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
-    "summary": "Serviços Novo modelo inclui aluguéis e condomínios, e a Calculadora oficial faz a conta dos novos tributos. O Serpro opera a plataforma nacional",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
   },
   {
     "date": "2026-12-04",

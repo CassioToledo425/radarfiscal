@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-18",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
+    "title": "18 de dezembro de 2026 Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
+    "summary": "",
+    "url": "https://fenacon.org.br/reforma-tributaria/secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-18",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
+    "title": "18 de dezembro de 2026 Receita Federal amplia lista de benefícios tributários da Dirbi",
+    "summary": "",
+    "url": "https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/",
+    "category": "Radar fiscal"
+  },
+  {
     "date": "2026-12-17",
     "source": "FENACON",
     "level": "institutional",
@@ -54,16 +74,6 @@
     "source": "FENACON",
     "level": "institutional",
     "kind": "update",
-    "title": "16 de dezembro de 2026 Reforma tributária e o futuro do Simples Nacional para assessores de investimentos",
-    "summary": "",
-    "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-e-o-futuro-do-simples-nacional-para-assessores-de-investimentos/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-16",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
     "title": "16 de dezembro de 2026 Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
     "summary": "",
     "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico/",
@@ -87,16 +97,6 @@
     "title": "16 de dezembro de 2026 Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
     "summary": "",
     "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-15",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
-    "title": "15 de dezembro de 2026 Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
-    "summary": "",
-    "url": "https://fenacon.org.br/reforma-tributaria/novas-regras-do-ibs-e-da-cbs-ameacam-avanco-de-pequenas-empresas-no-comercio-exterior/",
     "category": "Radar fiscal"
   },
   {
@@ -134,7 +134,17 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "SIMPLES NACIONAL Pedido cancelado no marketplace entra em que mês do PGDAS-D? Hoje 18:00",
+    "title": "SIMPLES NACIONAL Pedido cancelado no marketplace entra em que mês do PGDAS-D? Ontem 21:30",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/artigos/81914/simples-nacional-como-declarar-cancelamentos-e-devolucoes/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "SIMPLES NACIONAL Pedido cancelado no marketplace entra em que mês do PGDAS-D? Ontem 18:00",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/artigos/81873/simples-nacional-como-tratar-cancelamentos-e-devolucoes/",
     "category": "Radar fiscal"
@@ -144,9 +154,19 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "SIMPLES NACIONAL PLP do Simples deve impor contribuição previdenciária a quem contratar MEI Hoje 15:15",
+    "title": "SIMPLES NACIONAL PLP do Simples deve impor contribuição previdenciária a quem contratar MEI Ontem 15:15",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81898/contratacao-de-mei-pode-gerar-nova-contribuicao-previdenciaria/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "SIMPLES NACIONAL Ministro da Fazenda estima impacto de até R$ 100 bi por ano com ampliação do teto do Simples Hoje 12:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/",
     "category": "Radar fiscal"
   },
   {
@@ -184,7 +204,27 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Split payment: o que as empresas precisam fazer antes da nova etapa da Reforma Tributária? Hoje 18:30",
+    "title": "RETENÇÃO NA FONTE RFB consolida regras de retenção de IRRF e CSLL para janeiro e encerra retenções de PIS e Cofins em 2027 Hoje 09:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81924/retencao-na-fonte-mudancas-em-irrf-e-csll-comecam-em-2027/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REGIMES TRIBUTÁRIOS Reforma Tributária: Reporto terá regras para transferência de bens Hoje 11:30",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA Split payment: o que as empresas precisam fazer antes da nova etapa da Reforma Tributária? Ontem 18:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/artigos/81874/split-payment-como-preparar-sua-empresa-para-a-mudanca/",
     "category": "Radar fiscal"
@@ -194,7 +234,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Simples Nacional híbrido: cuidado, sua empresa pode ficar sem o crédito do estoque Hoje 13:30",
+    "title": "REFORMA TRIBUTÁRIA Simples Nacional híbrido: cuidado, sua empresa pode ficar sem o crédito do estoque Ontem 13:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/artigos/81905/credito-de-estoque-pode-afetar-o-simples-nacional-hibrido/",
     "category": "Radar fiscal"
@@ -204,7 +244,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA STJ debate hoje (17) competência judicial para disputas da Reforma Tributária Hoje 11:15",
+    "title": "REFORMA TRIBUTÁRIA STJ debate hoje (17) competência judicial para disputas da Reforma Tributária Ontem 11:15",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
     "category": "Radar fiscal"
@@ -214,7 +254,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA STF nega liminar e mantém CBS e IBS a partir de janeiro de 2027; decisão vai a referendo do Plenário Hoje 20:30",
+    "title": "REFORMA TRIBUTÁRIA STF nega liminar e mantém CBS e IBS a partir de janeiro de 2027; decisão vai a referendo do Plenário Ontem 20:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/",
     "category": "Radar fiscal"
@@ -224,17 +264,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma tributária do consumo: CNPJ para pessoas físicas Ontem 17:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81866/reforma-tributaria-do-consumo-cnpj-para-pessoas-fisicas/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Receita reconhece crédito de estoque para empresa do Simples que optar pela CBS regular Hoje 09:00",
+    "title": "REFORMA TRIBUTÁRIA Receita reconhece crédito de estoque para empresa do Simples que optar pela CBS regular Ontem 09:00",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/",
     "category": "Radar fiscal"
@@ -244,7 +274,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Paraná contribui para estudos sobre contratos na Reforma Tributária Hoje 17:00",
+    "title": "REFORMA TRIBUTÁRIA Paraná contribui para estudos sobre contratos na Reforma Tributária Ontem 17:00",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
     "category": "Radar fiscal"
@@ -254,7 +284,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA CNPJ técnico: o que profissionais liberais e autônomos precisam saber sobre a nova exigência da Receita Federal Hoje 20:00",
+    "title": "REFORMA TRIBUTÁRIA CNPJ técnico: o que profissionais liberais e autônomos precisam saber sobre a nova exigência da Receita Federal Ontem 20:00",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/artigos/81897/cnpj-tecnico-quem-precisa-se-inscrever-em-2027/",
     "category": "Radar fiscal"
@@ -264,7 +294,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA CBS e IBS: novas regras para 2027 adiam pagamento, mas exigem antecipação do saldo estimado Hoje 09:30",
+    "title": "REFORMA TRIBUTÁRIA CBS e IBS: novas regras para 2027 adiam pagamento, mas exigem antecipação do saldo estimado Ontem 09:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/",
     "category": "Radar fiscal"
@@ -287,6 +317,26 @@
     "title": "OFICINA CRCSP | REFORMA TRIBUTÁRIA: SUA PREFEITURA ESTÁ PREPARADA? Os desafios e as ações práticas para a nova realidade tributária.",
     "summary": "Capacitadora: CRCSP - CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SAO PAULO Programa: OFICINA CRCSP | REFORMA TRIBUTÁRIA: SUA PREFEITURA ESTÁ PREPARADA? Os desafios e as ações práticas para a nova realidade tributária. Palestrantes: Luciano de Lima e Alexandre Di Pietra Moderadora: Márcia de Souza Montanholi Horári",
     "url": "https://cfc.org.br/eventoscfc/oficina-crcsp-reforma-tributaria-sua-prefeitura-esta-preparada-os-desafios-e-as-acoes-praticas-para-a-nova-realidade-tributaria/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "OBRIGAÇÕES FISCAIS Receita Federal amplia lista de benefícios informados na Dirbi Hoje 09:30",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81929/dirbi-passa-a-incluir-38-novos-beneficios-fiscais/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "NFS-E DANFSe: versão 1.03.01 corrige fórmula dos ajustes do ISSQN Hoje 09:15",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81922/danfse-versao-1-03-01-corrige-ajustes-do-issqn/",
     "category": "Radar fiscal"
   },
   {
@@ -314,7 +364,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "IS Lei fixa início das regras transitórias do Imposto Seletivo Hoje 09:45",
+    "title": "IS Lei fixa início das regras transitórias do Imposto Seletivo Ontem 09:45",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
     "category": "Radar fiscal"
@@ -324,17 +374,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "INCENTIVO FISCAL PDP do SUS: Câmara aprova alívio de IRPJ e CSLL para receitas ligadas a investimentos Ontem 16:45",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81863/pdp-do-sus-camara-aprova-beneficio-de-irpj-e-csll/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "IMPOSTO DE RENDA STJ admite abater remunerações variáveis de diretores e conselheiros do IRPJ Hoje 16:30",
+    "title": "IMPOSTO DE RENDA STJ admite abater remunerações variáveis de diretores e conselheiros do IRPJ Ontem 16:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/",
     "category": "Radar fiscal"
@@ -344,17 +384,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "IBS/CBS Câmara aprova regra de IBS e CBS para passagens aéreas Ontem 15:45",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "GESTÃO FISCAL Projeto avança no Senado e prevê Conselho de Gestão Fiscal com 15 integrantes Hoje 14:30",
+    "title": "GESTÃO FISCAL Projeto avança no Senado e prevê Conselho de Gestão Fiscal com 15 integrantes Ontem 14:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81892/senado-avanca-com-regulamentacao-do-conselho-de-gestao-fiscal/",
     "category": "Radar fiscal"
@@ -404,7 +434,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "CRÉDITO TRIBUTÁRIO STJ permite que Fazenda reserve crédito antes de execução fiscal Hoje 16:15",
+    "title": "CRÉDITO TRIBUTÁRIO STJ permite que Fazenda reserve crédito antes de execução fiscal Ontem 16:15",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81900/fazenda-pode-habilitar-credito-antes-da-execucao-fiscal/",
     "category": "Radar fiscal"
@@ -464,7 +494,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "Analisando Tributos Simples Nacional: resolução esclarece fim do regime caixa e inclusão de juros e multa Hoje 10:30",
+    "title": "Analisando Tributos Simples Nacional: resolução esclarece fim do regime caixa e inclusão de juros e multa Ontem 10:30",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81893/simples-nacional-resolucao-esclarece-regras-de-receita/",
     "category": "Radar fiscal"

@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "source": "Receita Federal",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
-    "summary": "Serviços Empresas que ingressarão no Simples Nacional em janeiro de 2027 devem verificar os dados de receita bruta e folha de salários para assegurar o cálculo correto dos tributos. tags: RTC",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
-  },
-  {
-    "date": "2026-12-16",
-    "source": "Receita Federal",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-    "summary": "Arrecadação e Cobrança Regime transitório dá mais tempo para quitar o saldo definitivo dos novos tributos, e o contribuinte deve recolher um valor estimado no mês seguinte ao de cada apuração. tags: RTC",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
-  },
-  {
-    "date": "2026-12-15",
-    "source": "Receita Federal",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
-    "summary": "Serviços Microempresas e empresas de pequeno porte têm até o próximo domingo (20/12) para rever suas escolhas quanto ao regime de tributação aplicável a partir de janeiro de 2027. tags: RTC",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
-  },
-  {
     "date": "2026-12-15",
     "source": "CGIBS",
     "level": "official",
@@ -58,36 +28,6 @@
     "title": "ATO CONJUNTO RFB/CGIBS Nº 16, DE 15 DE DEZEMBRO DE 2026",
     "summary": "Publicação normativa oficial do Comitê Gestor do IBS.",
     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/17142120-ato-conjunto-rfb-cgibs-16-15-12-dou.pdf"
-  },
-  {
-    "date": "2026-12-14",
-    "source": "Receita Federal",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-    "summary": "Tributação Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo. tags: RTC",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
-  },
-  {
-    "date": "2026-12-14",
-    "source": "Receita Federal",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
-    "summary": "Tributação Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS. tags: RTC",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
-  },
-  {
-    "date": "2026-12-14",
-    "source": "Receita Federal",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
-    "summary": "Tributação Orientações operacionais para implementação da devolução personalizada da Contribuição sobre Bens e Serviços (CBS), na modalidade Cashback Desconto, pelos prestadores de serviços de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário, gás canalizado e telecomunicações. t",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
   },
   {
     "date": "2026-12-14",

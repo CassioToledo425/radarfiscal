@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "status": "em_implementacao",
   "status_label": "Em implementação",
   "summary": "A Plataforma Pública do Split Payment já possui documentação técnica aprovada para CBS e IBS. A implantação é gradual e depende dos atos que definem as hipóteses e etapas de utilização.",
@@ -94,9 +94,21 @@
   "documents": [
     {
       "name": "Manual de Integração",
+      "version": "v1.2.0",
+      "status": "Atual",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082231-split-payment-manual-de-integracao-v1-2-0.zip"
+    },
+    {
+      "name": "Manual de Integração",
       "version": "v1.1.1",
       "status": "Atual",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24145324-split-payment-manual-de-integracao-v1-1-1.zip"
+    },
+    {
+      "name": "Manual de Operações",
+      "version": "v1.1.0",
+      "status": "Atual",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082232-split-payment-manual-de-operacoes-v1-1-0.zip"
     },
     {
       "name": "Manual de Operações",
@@ -106,9 +118,21 @@
     },
     {
       "name": "Manual de Tempos",
+      "version": "v1.1.0",
+      "status": "Atual",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082229-split-payment-manual-de-tempos-v1-1-0.zip"
+    },
+    {
+      "name": "Manual de Tempos",
       "version": "v1.0.1",
       "status": "Atual",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24145528-split-payment-manual-de-tempos-v1-0-1.zip"
+    },
+    {
+      "name": "Manual de Segurança",
+      "version": "v1.1.0",
+      "status": "Atual",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082227-split-payment-manual-de-seguranca-v1-1-0.zip"
     },
     {
       "name": "Manual de Segurança",
@@ -130,9 +154,9 @@
     },
     {
       "name": "OpenAPI",
-      "version": "v1.1.1",
+      "version": "v1.2.0",
       "status": "Atual",
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24145327-split-payment-openapi-v1-1-1.zip"
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082226-split-payment-openapi-v1-2-0.zip"
     },
     {
       "name": "OpenAPI",
@@ -145,6 +169,12 @@
       "version": "v1.1.0",
       "status": "Atual",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202608/24154448-openapi-v1-1-0.zip"
+    },
+    {
+      "name": "OpenAPI",
+      "version": "v1.1.1",
+      "status": "Atual",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24145327-split-payment-openapi-v1-1-1.zip"
     }
   ],
   "house_impact": [
@@ -183,6 +213,36 @@
   "source_url": "https://www.cgibs.gov.br/split-payment",
   "auto_status": "ok",
   "auto_updates": [
+    {
+      "date": "2026-12-21",
+      "title": "OpenAPI atualizado para v1.2.0",
+      "summary": "Nova versão detectada automaticamente na página oficial do Split Payment do CGIBS.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082226-split-payment-openapi-v1-2-0.zip"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Manual de Segurança atualizado para v1.1.0",
+      "summary": "Nova versão detectada automaticamente na página oficial do Split Payment do CGIBS.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082227-split-payment-manual-de-seguranca-v1-1-0.zip"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Manual de Tempos atualizado para v1.1.0",
+      "summary": "Nova versão detectada automaticamente na página oficial do Split Payment do CGIBS.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082229-split-payment-manual-de-tempos-v1-1-0.zip"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Manual de Operações atualizado para v1.1.0",
+      "summary": "Nova versão detectada automaticamente na página oficial do Split Payment do CGIBS.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082232-split-payment-manual-de-operacoes-v1-1-0.zip"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Manual de Integração atualizado para v1.2.0",
+      "summary": "Nova versão detectada automaticamente na página oficial do Split Payment do CGIBS.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21082231-split-payment-manual-de-integracao-v1-2-0.zip"
+    },
     {
       "date": "2026-09-25",
       "title": "OpenAPI atualizado para v1.1.0",

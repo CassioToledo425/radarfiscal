@@ -1,12 +1,32 @@
 [
   {
-    "date": "2027-02-28",
-    "source": "Portal Contábeis",
-    "level": "specialized",
+    "date": "2026-12-23",
+    "source": "FENACON",
+    "level": "institutional",
     "kind": "update",
-    "title": "Reforma tributária Decisão de Dias Toffoli mantém regras de PIS e Cofins até 28 de fevereiro de 2027 Ontem 15:45",
+    "title": "23 de dezembro de 2026 Da guia única ao crédito tributário: a encruzilhada dos pequenos negócios na reforma tributária",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+    "url": "https://fenacon.org.br/reforma-tributaria/da-guia-unica-ao-credito-tributario-a-encruzilhada-dos-pequenos-negocios-na-reforma-tributaria/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-23",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
+    "title": "23 de dezembro de 2026 Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
+    "summary": "",
+    "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-23",
+    "source": "FENACON",
+    "level": "institutional",
+    "kind": "update",
+    "title": "23 de dezembro de 2026 Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+    "summary": "",
+    "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros-e-servidores/",
     "category": "Radar fiscal"
   },
   {
@@ -34,19 +54,49 @@
     "source": "FENACON",
     "level": "institutional",
     "kind": "update",
-    "title": "22 de dezembro de 2026 Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
-    "summary": "",
-    "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-22",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
     "title": "22 de dezembro de 2026 Adiamento da Reforma Tributária não deve interromper preparação das empresas, afirma diretor da Fenacon",
     "summary": "",
     "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-21",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "Reforma tributária Decisão de Dias Toffoli mantém regras de PIS e Cofins até 28 de fevereiro de 2027 21/12/2026 15:45",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-21",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA Reforma Tributária em 2027: como ficam as empresas do Simples e os MEIs? 21/12/2026 12:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-21",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA Reforma Tributária 2027: sua empresa pode faturar mais e lucrar menos? 21/12/2026 15:15",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/artigos/81565/cbs-em-2027-revise-precos-e-proteja-a-margem/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-21",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "AGENDA TRIBUTÁRIA Obrigações acessórias: confira os prazos de entrega de 21 a 31 de dezembro 21/12/2026 10:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81447/dezembro-prazos-de-pgdas-d-dctfweb-decripto-dme-e-doi/",
     "category": "Radar fiscal"
   },
   {
@@ -284,39 +334,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Paraná contribui para estudos sobre contratos na Reforma Tributária 17/12/2026 17:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-17",
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
     "title": "REFORMA TRIBUTÁRIA CNPJ técnico: o que profissionais liberais e autônomos precisam saber sobre a nova exigência da Receita Federal 17/12/2026 20:00",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/artigos/81897/cnpj-tecnico-quem-precisa-se-inscrever-em-2027/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-17",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
-    "title": "17 de dezembro de 2026 Senado aprova mudanças na regulamentação da Reforma Tributária",
-    "summary": "",
-    "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": "2026-12-17",
-    "source": "FENACON",
-    "level": "institutional",
-    "kind": "update",
-    "title": "17 de dezembro de 2026 Prazo para conferir e informar receitas anteriores para o Simples Nacional termina no domingo (20/12)",
-    "summary": "",
-    "url": "https://fenacon.org.br/reforma-tributaria/prazo-para-conferir-e-informar-receitas-anteriores-para-o-simples-nacional-termina-no-domingo-20-12/",
     "category": "Radar fiscal"
   },
   {
@@ -354,6 +374,16 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
+    "title": "Simples Nacional Empresas do Simples deverão corrigir apuração de IBS e CBS quando faltarem dados fiscais Hoje 11:30",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
     "title": "SIMPLES NACIONAL Encontre o anexo e calcule a alíquota da atividade de sua empresa através da descrição ou do CNAE.",
     "summary": "Ferramentas Ferramentas « Voltar Reforma Tributária Simples Nacional Anexos do Super Simples Análise Imposto de Renda Calculadora INSS e IR NFe DANFE/CTe DACTE Ferramentas Contábeis Ferramentas que ajudam o profissional contábil, empreendedores e acadêmicos",
     "url": "https://www.contabeis.com.br/conteudo/ferramentas/simples-nacional",
@@ -377,26 +407,6 @@
     "title": "Reforma Tributária e protagonismo dos profissionais da contabilidade são destaques da RBC nº 281",
     "summary": "A ampliação do papel estratégico dos profissionais da contabilidade na implementação da Reforma Tributária do Consumo é o principal destaque da edição nº 281 da Revista Brasileira de Contabilidade (RBC), publicação editada pelo Conselho Federal de Contabilidade (CFC). A revista, referente aos meses de setembro e outubr",
     "url": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma Tributária em 2027: como ficam as empresas do Simples e os MEIs? Ontem 12:00",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma Tributária 2027: sua empresa pode faturar mais e lucrar menos? Ontem 15:15",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81565/cbs-em-2027-revise-precos-e-proteja-a-margem/",
     "category": "Radar fiscal"
   },
   {
@@ -534,9 +544,9 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "AGENDA TRIBUTÁRIA Obrigações acessórias: confira os prazos de entrega de 21 a 31 de dezembro Ontem 10:00",
+    "title": "ARTIGO TRIBUTÁRIO IRPFM e a Declaração de Ajuste Anual do exercício 2027 Hoje 13:30",
     "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81447/dezembro-prazos-de-pgdas-d-dctfweb-decripto-dme-e-doi/",
+    "url": "https://www.contabeis.com.br/conteudo/artigos/81619/irpfm-minuta-preve-novas-regras-para-altas-rendas/",
     "category": "Radar fiscal"
   }
 ]

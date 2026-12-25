@@ -1,6 +1,26 @@
 [
   {
     "date": "2026-12-23",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "Simples Nacional Empresas do Simples deverão corrigir apuração de IBS e CBS quando faltarem dados fiscais 23/12/2026 11:30",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-23",
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "ARTIGO TRIBUTÁRIO IRPFM e a Declaração de Ajuste Anual do exercício 2027 23/12/2026 13:30",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/artigos/81619/irpfm-minuta-preve-novas-regras-para-altas-rendas/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": "2026-12-23",
     "source": "FENACON",
     "level": "institutional",
     "kind": "update",
@@ -354,16 +374,6 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "Simples Nacional Empresas do Simples deverão corrigir apuração de IBS e CBS quando faltarem dados fiscais Ontem 11:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
     "title": "SIMPLES NACIONAL Encontre o anexo e calcule a alíquota da atividade de sua empresa através da descrição ou do CNAE.",
     "summary": "Ferramentas Ferramentas « Voltar Reforma Tributária Simples Nacional Anexos do Super Simples Análise Imposto de Renda Calculadora INSS e IR NFe DANFE/CTe DACTE Ferramentas Contábeis Ferramentas que ajudam o profissional contábil, empreendedores e acadêmicos",
     "url": "https://www.contabeis.com.br/conteudo/ferramentas/simples-nacional",
@@ -374,7 +384,7 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "Reforma tributária CBS: como testar pagamentos e apuração antes de março Hoje 13:00",
+    "title": "Reforma tributária CBS: como testar pagamentos e apuração antes de março Ontem 13:00",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
     "category": "Radar fiscal"
@@ -404,9 +414,19 @@
     "source": "Portal Contábeis",
     "level": "specialized",
     "kind": "update",
-    "title": "REFORMA TRIBUTÁRIA Reforma Tributária e capital de giro: o impacto não será igual para todas as empresas Hoje 15:15",
+    "title": "REFORMA TRIBUTÁRIA Reforma Tributária e capital de giro: o impacto não será igual para todas as empresas Ontem 15:15",
     "summary": "",
     "url": "https://www.contabeis.com.br/conteudo/artigos/81566/reforma-tributaria-pode-afetar-o-capital-de-giro/",
+    "category": "Radar fiscal"
+  },
+  {
+    "date": null,
+    "source": "Portal Contábeis",
+    "level": "specialized",
+    "kind": "update",
+    "title": "REFORMA TRIBUTÁRIA Novo DANFE passa a detalhar IBS, CBS e Imposto Seletivo Hoje 09:00",
+    "summary": "",
+    "url": "https://www.contabeis.com.br/conteudo/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
     "category": "Radar fiscal"
   },
   {
@@ -537,16 +557,6 @@
     "title": "Atuação do CFC fortalece a valorização dos profissionais da contabilidade na reforma tributária",
     "summary": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade conquistaram importante reconhecimento de sua atuaçã",
     "url": "https://cfc.org.br/noticias/atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidade-na-reforma-tributaria/",
-    "category": "Radar fiscal"
-  },
-  {
-    "date": null,
-    "source": "Portal Contábeis",
-    "level": "specialized",
-    "kind": "update",
-    "title": "ARTIGO TRIBUTÁRIO IRPFM e a Declaração de Ajuste Anual do exercício 2027 Ontem 13:30",
-    "summary": "",
-    "url": "https://www.contabeis.com.br/conteudo/artigos/81619/irpfm-minuta-preve-novas-regras-para-altas-rendas/",
     "category": "Radar fiscal"
   }
 ]

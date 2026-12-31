@@ -5,6 +5,16 @@
     "level": "official",
     "kind": "update",
     "kind_label": "Atualização",
+    "title": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+    "summary": "Tributação Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano. tags: RTC",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027"
+  },
+  {
+    "date": "2026-12-30",
+    "source": "Receita Federal",
+    "level": "official",
+    "kind": "update",
+    "kind_label": "Atualização",
     "title": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
     "summary": "Institucional Programa Nacional de Conformidade Tributária segue até 28 de fevereiro de 2027, assegurando oportunidades de correção de inconsistências, preservação de garantias legais e acompanhamento dos contribuintes durante a transição para o novo sistema tributário. tags: RTC",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria"
@@ -28,6 +38,16 @@
     "title": "RESOLUÇÃO CGIBS Nº 25, DE 30 DE DEZEMBRO DE 2026",
     "summary": "Publicação normativa oficial do Comitê Gestor do IBS.",
     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/30132808-resolucao-cgibs-25-2026-remuneracao-261230-132458.pdf"
+  },
+  {
+    "date": "2026-12-30",
+    "source": "Receita Federal",
+    "level": "official",
+    "kind": "update",
+    "kind_label": "Atualização",
+    "title": "Comunicado Conjunto RFB/CGIBS",
+    "summary": "Institucional Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027. tags: RTC",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs"
   },
   {
     "date": "2026-12-29",
@@ -118,16 +138,6 @@
     "title": "ATO CONJUNTO RFB/CGIBS Nº 19, DE 18 DE DEZEMBRO DE 2026",
     "summary": "Publicação normativa oficial do Comitê Gestor do IBS.",
     "url": "https://www.cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf"
-  },
-  {
-    "date": "2026-12-16",
-    "source": "Receita Federal",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
-    "summary": "Serviços Empresas que ingressarão no Simples Nacional em janeiro de 2027 devem verificar os dados de receita bruta e folha de salários para assegurar o cálculo correto dos tributos. tags: RTC",
-    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
   },
   {
     "date": "2026-12-15",
@@ -588,15 +598,5 @@
     "title": "Editais de Credenciamento",
     "summary": "",
     "url": "https://www.cgibs.gov.br/editais-de-credenciamento"
-  },
-  {
-    "date": null,
-    "source": "CGIBS",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Editais de Chamamento Público",
-    "summary": "",
-    "url": "https://www.cgibs.gov.br/editais-de-chamamento-publico"
   }
 ]

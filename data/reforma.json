@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-31",
+    "source": "Receita Federal",
+    "level": "official",
+    "kind": "update",
+    "kind_label": "Atualização",
+    "title": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
+    "summary": "Tributação Nova instância reúne Receita Federal a as administrações tributárias dos Estados e dos Municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos tributários tags: RTC",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais"
+  },
+  {
+    "date": "2026-12-31",
+    "source": "Receita Federal",
+    "level": "official",
+    "kind": "update",
+    "kind_label": "Atualização",
+    "title": "Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária",
+    "summary": "Tributação Material esclarece dúvidas sobre a transição para a CBS, aproveitamento de créditos tributários, Simples Nacional e outros temas relevantes para empresas e profissionais da contabilidade. tags: RTC",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria"
+  },
+  {
     "date": "2026-12-30",
     "source": "Receita Federal",
     "level": "official",
@@ -578,25 +598,5 @@
     "title": "ATO CONJUNTO RFB/CGIBS Nº 1, DE 22 DE DEZEMBRO DE 2025",
     "summary": "Publicação normativa oficial do Comitê Gestor do IBS.",
     "url": "https://www.cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf"
-  },
-  {
-    "date": null,
-    "source": "CGIBS",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Plano de Contratações Anual",
-    "summary": "",
-    "url": "https://www.cgibs.gov.br/plano-de-contratacoes-anual"
-  },
-  {
-    "date": null,
-    "source": "CGIBS",
-    "level": "official",
-    "kind": "update",
-    "kind_label": "Atualização",
-    "title": "Editais de Credenciamento",
-    "summary": "",
-    "url": "https://www.cgibs.gov.br/editais-de-credenciamento"
   }
 ]
